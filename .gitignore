@@ -1,0 +1,11 @@
+data/
+models/
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
