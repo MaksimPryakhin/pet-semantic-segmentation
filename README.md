@@ -49,7 +49,7 @@
 ## Как запустить
 
 ```bash
-git clone https://github.com
+git clone https://github.com/MaksimPryakhin/pet-semantic-segmentation.git
 cd pet-semantic-segmentation
 pip install -r requirements.txt
 jupyter notebook notebooks/pet_segmentation.ipynb
